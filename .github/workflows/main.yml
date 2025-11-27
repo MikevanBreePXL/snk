@@ -16,7 +16,7 @@ jobs:
       - run: npm run lint
       - run: bun test
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.TOKEN }}
 
   test-action:
     runs-on: ubuntu-latest
@@ -57,7 +57,7 @@ jobs:
           target_branch: output
           build_dir: dist
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.TOKEN }}
 
   test-action-svg-only:
     runs-on: ubuntu-latest
@@ -97,7 +97,7 @@ jobs:
           target_branch: output-svg-only
           build_dir: dist
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.TOKEN }}
 
   deploy-ghpages:
     runs-on: ubuntu-latest
